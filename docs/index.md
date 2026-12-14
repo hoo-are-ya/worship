@@ -20,6 +20,7 @@ Dec   | 6    | ALL-IN   |          |                |
 
 Date | Lyrics | Chords   | Powerpoint
 ---   | ---  | ---  | ---  
+Sunday 20th December 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-12-20.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-12-20.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-12-20.pptx)
 Sunday 13th December 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-12-13.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-12-13.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-12-13.pptx)
 
 
