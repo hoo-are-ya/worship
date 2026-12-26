@@ -40,7 +40,20 @@ Aug   | 2    | Michael  | Jenn     | Dele
 Sep   | 6    | Emma     | Val      | Emma, Dele     
 ..    | 13   | Michael  | Val      | Dele           
 ..    | 20   | Florence | Jenn     | Michael, Dele  
-..    | 27   | ALL-IN   |          |              
+..    | 27   | ALL-IN   |          |  
+Oct   | 4    | Dele     | Debbie   | Dele, Tony     | All
+..    | 11   | Parveen  | Jenn     | Dele, Tony     | All
+..    | 18   | Michael  | Debbie   | Dele, Tony     | All
+..    | 25   | Dele     | Jenn     | Dele, Tony     | All
+Nov   | 1    | Florence | Michael  | Dele, Tony     | All
+..    | 8    | Emma     | Debbie   | Emma, Tony     | All 
+..    | 15   | Parveen  | Jenn     | Dele, Tony     | All
+..    | 22   | Michael  | Debbie   | Dele, Tony     | All
+..    | 29   | Emma     | Michael  | Emma,Dele,Tony | All
+Dec   | 6    | ALL-IN   |          |                | 
+..    | 13   | Florence | Jenn     | Dele, Tony     | All
+..    | 20   | Emma     | Florence | Emma,Dele,Tony | All
+..    | 27   |          |          |                |            
 
 
 
@@ -245,6 +258,8 @@ Dec  | 4 | Michael | Jennifer, Florence | Dele
 ## Worship Sessions
 
 ### 2026
+Sunday 20th December 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-12-20-1.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-12-20-1.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-12-20-1.pptx)
+Sunday 13th December 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-12-13.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-12-13.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-12-13.pptx)
 Sunday 29th November 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-11-29.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-11-29.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-11-29.pptx)
 Sunday 22nd November 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-11-22-1.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-11-22-1.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-11-22-1.pptx)
 Sunday 15th November 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-11-15.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-11-15.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-11-15.pptx)

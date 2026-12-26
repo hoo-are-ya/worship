@@ -2,27 +2,14 @@
 
 Month | Date | Leader   | BVs      | Music          | PA
 ---   | ---  | ---      | ---      | ---            | ---
-Oct   | 4    | Dele     | Debbie   | Dele, Tony     | All
-..    | 11   | Parveen  | Jenn     | Dele, Tony     | All
-..    | 18   | Michael  | Debbie   | Dele, Tony     | All
-..    | 25   | Dele     | Jenn     | Dele, Tony     | All
-Nov   | 1    | Florence | Michael  | Dele, Tony     | All
-..    | 8    | Emma     | Debbie   | Emma, Tony     | All 
-..    | 15   | Parveen  | Jenn     | Dele, Tony     | All
-..    | 22   | Michael  | Debbie   | Dele, Tony     | All
-..    | 29   | Emma     | Michael  | Emma,Dele,Tony | All
-Dec   | 6    | ALL-IN   |          |                | 
-..    | 13   | Florence | Jenn     | Dele, Tony     | All
-..    | 20   | Emma     | Florence | Emma,Dele,Tony | All
-..    | 27   |          |          |                |
+Jan   | 3    | Michael  | Jen      | Tony, Eric     | All
+      |      |          |          |                |
 
 # Worship Sessions  
 
 Date | Lyrics | Chords   | Powerpoint
 ---   | ---  | ---  | ---  
-Sunday 20th December 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-12-20-1.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-12-20-1.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-12-20-1.pptx)
-Sunday 13th December 2026 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2026-12-13.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2026-12-13.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2026-12-13.pptx)
-
+Sunday 3rd January 2027 |[Lyrics](https://hoo-are-ya.github.io/worship/songs_2027-01-03.pdf)        |[Chords](https://hoo-are-ya.github.io/worship/chords_2027-01-03.pdf)         |[PPT](https://hoo-are-ya.github.io/worship/songs_2027-01-03.pptx)
 
 # Song Keys by Worship Leaders
 
